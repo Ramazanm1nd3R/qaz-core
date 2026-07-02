@@ -17,6 +17,9 @@ dependencies = []
 [project.optional-dependencies]
 dev = ["pytest>=8.0", "ruff>=0.5"]
 
+[project.scripts]
+qaz = "qaz_core.cli:main"
+
 [tool.setuptools.packages.find]
 include = ["qaz_core*"]
 
